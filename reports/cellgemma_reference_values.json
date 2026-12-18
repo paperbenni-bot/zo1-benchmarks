@@ -1,0 +1,88 @@
+{
+  "adamson": {
+    "source": "cellgemma-benchmarks/reports/scperturbench_adamson_seed1_metrics.json",
+    "methods": {
+      "stage1_only": {
+        "100": {
+          "mse": 0.05981996335965043,
+          "pearson_delta": 0.6229019037193075,
+          "edistance": 0.8615444447902745,
+          "sym_kldiv": 20.002540065375612,
+          "deg_overlap_fraction": 0.19066666666666665,
+          "deg_jaccard": 0.11007907943582987,
+          "wasserstein": 34.74400690423372
+        },
+        "5000": {
+          "mse": 0.004408655488306215,
+          "pearson_delta": 0.41082438299249524,
+          "edistance": 1.1455583103649543,
+          "sym_kldiv": 39.52561116250858,
+          "deg_overlap_fraction": 0.9914800000000003,
+          "deg_jaccard": 0.9831040042406739
+        }
+      },
+      "cellgemma_decoder": {
+        "100": {
+          "mse": 0.07894980027887435,
+          "pearson_delta": 0.6938999342203167,
+          "edistance": 1.0634289657848341,
+          "sym_kldiv": 19.58143899972992,
+          "deg_overlap_fraction": 0.28800000000000003,
+          "deg_jaccard": 0.17583165605168735,
+          "wasserstein": 36.14137530386021
+        },
+        "5000": {
+          "mse": 0.003127194918914403,
+          "pearson_delta": 0.4825993359358016,
+          "edistance": 0.8946748449320652,
+          "sym_kldiv": 37.67739418034139,
+          "deg_overlap_fraction": 0.9921466666666667,
+          "deg_jaccard": 0.9844163625050082
+        }
+      }
+    }
+  },
+  "papalexi": {
+    "source": "cellgemma-benchmarks/reports/scperturbench_papalexi_seed1_metrics.json",
+    "methods": {
+      "stage1_only": {
+        "100": {
+          "mse": 0.16349419380827168,
+          "pearson_delta": 0.3821279339073155,
+          "edistance": 1.7824622867279243,
+          "sym_kldiv": 25.699250517539717,
+          "deg_overlap_fraction": 0.144,
+          "deg_jaccard": 0.08051356059085213,
+          "wasserstein": 47.384670500307735
+        },
+        "5000": {
+          "mse": 0.006170113450649986,
+          "pearson_delta": 0.167173341480815,
+          "edistance": 1.3730003028005355,
+          "sym_kldiv": 38.24535734669179,
+          "deg_overlap_fraction": 0.9974000000000001,
+          "deg_jaccard": 0.9948134849391582
+        }
+      },
+      "cellgemma_decoder": {
+        "100": {
+          "mse": 0.16581858072599776,
+          "pearson_delta": 0.31622513039993755,
+          "edistance": 1.8044014865486098,
+          "sym_kldiv": 25.675219303425052,
+          "deg_overlap_fraction": 0.146,
+          "deg_jaccard": 0.08152873748542602,
+          "wasserstein": 47.79979796641062
+        },
+        "5000": {
+          "mse": 0.005505996020788246,
+          "pearson_delta": 0.2243250622381506,
+          "edistance": 1.2550439169955794,
+          "sym_kldiv": 38.134119037842844,
+          "deg_overlap_fraction": 0.9974000000000001,
+          "deg_jaccard": 0.9948134849391582
+        }
+      }
+    }
+  }
+}
